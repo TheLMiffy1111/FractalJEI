@@ -49,6 +49,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 		}
 	}
@@ -109,10 +110,11 @@ dependencies {
 		officialMojangMappings()
 		parchment "org.parchmentmc.data:parchment-1.21.1:2024.11.17@zip"
 	}
-	neoForge "net.neoforged:neoforge:21.1.249"
+	neoForge "net.neoforged:neoforge:21.1.268"
 
 	// JEI
-	implementation("mezz.jei:jei-1.21.1-neoforge:19.44.0.405") {transitive = false}
+	implementation("net.mezzdev.config:mezz_config-1.21.1-neoforge:0.7.1") {transitive = false}
+	implementation("mezz.jei:jei-1.21.1-neoforge:19.76.1.484") {transitive = false}
 
 	// Fractal
 	implementation "de.dafuqs:Fractal:1.6.0+1.21.1-neoforge"
