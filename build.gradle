@@ -49,6 +49,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 		}
 	}
@@ -120,7 +121,8 @@ dependencies {
 	modImplementation "com.terraformersmc:modmenu:17.0.0-beta.2"
 
 	// JEI
-	modImplementation("mezz.jei:jei-1.21.11-fabric:27.30.0.79") {transitive = false}
+	modImplementation("net.mezzdev.config:mezz_config-1.21.11-fabric:0.7.1") {transitive = false}
+	modImplementation("mezz.jei:jei-1.21.11-fabric:27.55.0.122") {transitive = false}
 
 	// Fractal
 	modImplementation "de.dafuqs:fractal:1.5.0+1.21.11"
